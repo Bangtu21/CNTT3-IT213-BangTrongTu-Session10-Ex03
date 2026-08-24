@@ -1,0 +1,16 @@
+spring:
+    application:
+        name: Session10-Ex03
+
+ai:
+    openai:
+        base-url: https://openrouter.ai/api
+        api-key: ${OPENROUTER_API_KEY}
+        chat:
+            options:
+                model: google/gemini-2.5-flash
+langfuse:
+    url: ${LANGFUSE_URL:https://cloud.langfuse.com}
+    public-key: ${LANGFUSE_PUBLIC_KEY}
+    secret-key: ${LANGFUSE_SECRET_KEY}
+
